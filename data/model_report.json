@@ -1514,6 +1514,77 @@
       -7.059877
      ]
     ]
+   },
+   {
+    "zone": "1462",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kel": "Sampangan",
+    "ids": [
+     "SP-06",
+     "SP-07",
+     "SP-08",
+     "SP-14"
+    ],
+    "ring": [
+     [
+      110.387504,
+      -7.012077
+     ],
+     [
+      110.387247,
+      -7.012172
+     ],
+     [
+      110.387051,
+      -7.012105
+     ],
+     [
+      110.386923,
+      -7.011941
+     ],
+     [
+      110.386927,
+      -7.011668
+     ],
+     [
+      110.387587,
+      -7.01013
+     ],
+     [
+      110.389494,
+      -7.006406
+     ],
+     [
+      110.389616,
+      -7.006337
+     ],
+     [
+      110.389756,
+      -7.006319
+     ],
+     [
+      110.392656,
+      -7.006529
+     ],
+     [
+      110.392901,
+      -7.006651
+     ],
+     [
+      110.392991,
+      -7.006909
+     ],
+     [
+      110.392874,
+      -7.007157
+     ],
+     [
+      110.387504,
+      -7.012077
+     ]
+    ]
    }
   ],
   "frontR": [
@@ -1531,7 +1602,8 @@
    "3-gayamsari",
    "4-pedalangan",
    "5-sumurboto",
-   "6-karangrejo"
+   "6-karangrejo",
+   "7-sampangan"
   ],
   "anchors": [
    {
@@ -2797,6 +2869,223 @@
     "year": 2026,
     "kind": "area",
     "kel": "Karangrejo"
+   },
+   {
+    "id": "SP-01",
+    "lat": -7.008716,
+    "lng": 110.394727,
+    "zone": "637",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sampangan",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "menoreh"
+    ]
+   },
+   {
+    "id": "SP-02",
+    "lat": -7.015425,
+    "lng": 110.394087,
+    "zone": "326",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sampangan",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "lamongan"
+    ]
+   },
+   {
+    "id": "SP-03",
+    "lat": -7.005254,
+    "lng": 110.396516,
+    "zone": "199",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sampangan",
+    "roads": [
+     "kelud",
+     "tumpang"
+    ],
+    "roadR": {
+     "tumpang": [
+      20.0,
+      40.0
+     ]
+    }
+   },
+   {
+    "id": "SP-04",
+    "lat": -7.014432,
+    "lng": 110.38979,
+    "zone": "639",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sampangan",
+    "roads": [
+     "menoreh"
+    ]
+   },
+   {
+    "id": "SP-05",
+    "lat": -7.009391,
+    "lng": 110.392527,
+    "zone": "637",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sampangan",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "menoreh"
+    ]
+   },
+   {
+    "id": "SP-06",
+    "lat": -7.010293,
+    "lng": 110.38791,
+    "zone": "1462",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
+   },
+   {
+    "id": "SP-07",
+    "lat": -7.00668,
+    "lng": 110.38973,
+    "zone": "1462",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
+   },
+   {
+    "id": "SP-08",
+    "lat": -7.00689,
+    "lng": 110.39263,
+    "zone": "1462",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
+   },
+   {
+    "id": "SP-09",
+    "lat": -7.011543,
+    "lng": 110.39491,
+    "zone": "218",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SP-10",
+    "lat": -7.01183,
+    "lng": 110.38981,
+    "zone": "221",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
+   },
+   {
+    "id": "SP-11",
+    "lat": -7.00914,
+    "lng": 110.39012,
+    "zone": "1460",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
+   },
+   {
+    "id": "SP-12",
+    "lat": -7.01337,
+    "lng": 110.39393,
+    "zone": "218",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SP-13",
+    "lat": -7.01006,
+    "lng": 110.3956,
+    "zone": "218",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan",
+    "margin": 1.0,
+    "r": [
+     15.0,
+     20.0
+    ]
+   },
+   {
+    "id": "SP-14",
+    "lat": -7.01181,
+    "lng": 110.38726,
+    "zone": "1462",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
+   },
+   {
+    "id": "SP-15",
+    "lat": -7.01522,
+    "lng": 110.38839,
+    "zone": "638",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sampangan"
    }
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
