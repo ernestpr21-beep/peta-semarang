@@ -1585,6 +1585,80 @@
       -7.012077
      ]
     ]
+   },
+   {
+    "zone": "1226",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kel": "Jomblang",
+    "ids": [
+     "JB-09",
+     "JB-12",
+     "JB-14"
+    ],
+    "ring": [
+     [
+      110.436472,
+      -7.019636
+     ],
+     [
+      110.4363,
+      -7.019755
+     ],
+     [
+      110.43616,
+      -7.01977
+     ],
+     [
+      110.436024,
+      -7.019732
+     ],
+     [
+      110.435914,
+      -7.019644
+     ],
+     [
+      110.435846,
+      -7.019521
+     ],
+     [
+      110.435829,
+      -7.019381
+     ],
+     [
+      110.435868,
+      -7.019245
+     ],
+     [
+      110.438428,
+      -7.014235
+     ],
+     [
+      110.438632,
+      -7.014058
+     ],
+     [
+      110.438903,
+      -7.014072
+     ],
+     [
+      110.439088,
+      -7.01427
+     ],
+     [
+      110.439104,
+      -7.014475
+     ],
+     [
+      110.438557,
+      -7.017015
+     ],
+     [
+      110.436472,
+      -7.019636
+     ]
+    ]
    }
   ],
   "frontR": [
@@ -1603,7 +1677,10 @@
    "4-pedalangan",
    "5-sumurboto",
    "6-karangrejo",
-   "7-sampangan"
+   "7-sampangan",
+   "8-gebangsari",
+   "8-jomblang",
+   "8-pandean-lamper"
   ],
   "anchors": [
    {
@@ -3086,6 +3163,608 @@
     "year": 2026,
     "kind": "area",
     "kel": "Sampangan"
+   },
+   {
+    "id": "JB-01",
+    "lat": -7.014224,
+    "lng": 110.43124,
+    "zone": "1247",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Jomblang",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "dr wahidin"
+    ]
+   },
+   {
+    "id": "JB-02",
+    "lat": -7.00878,
+    "lng": 110.432679,
+    "zone": "174",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Jomblang",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "mayjen mt haryono"
+    ]
+   },
+   {
+    "id": "JB-03",
+    "lat": -7.011539,
+    "lng": 110.444656,
+    "zone": "1232",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Jomblang",
+    "roads": [
+     "kedungmundu"
+    ]
+   },
+   {
+    "id": "JB-04",
+    "lat": -7.01342,
+    "lng": 110.441303,
+    "zone": "1233",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Jomblang",
+    "roads": [
+     "tandang"
+    ]
+   },
+   {
+    "id": "JB-05",
+    "lat": -7.009279,
+    "lng": 110.43539,
+    "zone": "792",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Jomblang",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "tentara pelajar"
+    ]
+   },
+   {
+    "id": "JB-06",
+    "lat": -7.01974,
+    "lng": 110.43938,
+    "zone": "316",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "JB-07",
+    "lat": -7.01463,
+    "lng": 110.43548,
+    "zone": "318",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "JB-08",
+    "lat": -7.01686,
+    "lng": 110.44218,
+    "zone": "315",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang"
+   },
+   {
+    "id": "JB-09",
+    "lat": -7.01686,
+    "lng": 110.43823,
+    "zone": "1226",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang"
+   },
+   {
+    "id": "JB-10",
+    "lat": -7.012,
+    "lng": 110.43391,
+    "zone": "1231",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang"
+   },
+   {
+    "id": "JB-11",
+    "lat": -7.01464,
+    "lng": 110.44297,
+    "zone": "1235",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang"
+   },
+   {
+    "id": "JB-12",
+    "lat": -7.0144,
+    "lng": 110.43875,
+    "zone": "1226",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang"
+   },
+   {
+    "id": "JB-13",
+    "lat": -7.01097,
+    "lng": 110.44072,
+    "zone": "1234",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang",
+    "margin": 1.0
+   },
+   {
+    "id": "JB-14",
+    "lat": -7.01941,
+    "lng": 110.43619,
+    "zone": "1226",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang"
+   },
+   {
+    "id": "JB-15",
+    "lat": -7.016845,
+    "lng": 110.433935,
+    "zone": "1224",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jomblang",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "PL-01",
+    "lat": -6.99805,
+    "lng": 110.440645,
+    "zone": "113",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Pandean Lamper",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "majapahit"
+    ]
+   },
+   {
+    "id": "PL-02",
+    "lat": -6.998701,
+    "lng": 110.442825,
+    "zone": "113",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Pandean Lamper",
+    "roads": [
+     "majapahit"
+    ]
+   },
+   {
+    "id": "PL-03",
+    "lat": -6.992009,
+    "lng": 110.447349,
+    "zone": "696",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Pandean Lamper",
+    "margin": 1.0,
+    "roads": [
+     "gajah"
+    ]
+   },
+   {
+    "id": "PL-04",
+    "lat": -6.995583,
+    "lng": 110.446261,
+    "zone": "696",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Pandean Lamper",
+    "roads": [
+     "gajah"
+    ]
+   },
+   {
+    "id": "PL-05",
+    "lat": -6.987737,
+    "lng": 110.441398,
+    "zone": "1043",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Pandean Lamper",
+    "roads": [
+     "unta"
+    ]
+   },
+   {
+    "id": "PL-06",
+    "lat": -6.990403,
+    "lng": 110.443953,
+    "zone": "1051",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper"
+   },
+   {
+    "id": "PL-07",
+    "lat": -6.9915,
+    "lng": 110.441297,
+    "zone": "1050",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper"
+   },
+   {
+    "id": "PL-08",
+    "lat": -6.99547,
+    "lng": 110.44151,
+    "zone": "297",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper",
+    "margin": 1.0
+   },
+   {
+    "id": "PL-09",
+    "lat": -6.99657,
+    "lng": 110.44371,
+    "zone": "1047",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper"
+   },
+   {
+    "id": "PL-10",
+    "lat": -6.992613,
+    "lng": 110.445183,
+    "zone": "1054",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper"
+   },
+   {
+    "id": "PL-11",
+    "lat": -6.99043,
+    "lng": 110.44599,
+    "zone": "1044",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "PL-12",
+    "lat": -6.99346,
+    "lng": 110.44156,
+    "zone": "297",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper",
+    "margin": 1.0
+   },
+   {
+    "id": "PL-13",
+    "lat": -6.99254,
+    "lng": 110.44352,
+    "zone": "548",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper"
+   },
+   {
+    "id": "PL-14",
+    "lat": -6.98813,
+    "lng": 110.44375,
+    "zone": "1043",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper",
+    "margin": 1.0
+   },
+   {
+    "id": "PL-15",
+    "lat": -7.00074,
+    "lng": 110.44278,
+    "zone": "322",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Pandean Lamper"
+   },
+   {
+    "id": "GS-01",
+    "lat": -6.956301,
+    "lng": 110.462331,
+    "zone": "1738",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Gebangsari",
+    "roads": [
+     "kaligawe"
+    ]
+   },
+   {
+    "id": "GS-02",
+    "lat": -6.955838,
+    "lng": 110.466775,
+    "zone": "872",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Gebangsari",
+    "margin": 1.0,
+    "roads": [
+     "kaligawe"
+    ]
+   },
+   {
+    "id": "GS-03",
+    "lat": -6.969492,
+    "lng": 110.469081,
+    "zone": "1643",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Gebangsari",
+    "roads": [
+     "kapas timur"
+    ]
+   },
+   {
+    "id": "GS-04",
+    "lat": -6.96531,
+    "lng": 110.469461,
+    "zone": "1643",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Gebangsari",
+    "roads": [
+     "kapas timur"
+    ]
+   },
+   {
+    "id": "GS-05",
+    "lat": -6.960338,
+    "lng": 110.469331,
+    "zone": "1643",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0
+   },
+   {
+    "id": "GS-06",
+    "lat": -6.96192,
+    "lng": 110.46591,
+    "zone": "721",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "GS-07",
+    "lat": -6.96943,
+    "lng": 110.4631,
+    "zone": "1657",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "GS-08",
+    "lat": -6.963923,
+    "lng": 110.462657,
+    "zone": "998",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0
+   },
+   {
+    "id": "GS-09",
+    "lat": -6.96875,
+    "lng": 110.46635,
+    "zone": "1648",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari"
+   },
+   {
+    "id": "GS-10",
+    "lat": -6.96665,
+    "lng": 110.463187,
+    "zone": "1646",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0
+   },
+   {
+    "id": "GS-11",
+    "lat": -6.96328,
+    "lng": 110.46787,
+    "zone": "720",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari"
+   },
+   {
+    "id": "GS-12",
+    "lat": -6.95792,
+    "lng": 110.46853,
+    "zone": "1930",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0,
+    "r": [
+     15.0,
+     20.0
+    ]
+   },
+   {
+    "id": "GS-13",
+    "lat": -6.96889,
+    "lng": 110.46882,
+    "zone": "1648",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari"
+   },
+   {
+    "id": "GS-14",
+    "lat": -6.97042,
+    "lng": 110.46501,
+    "zone": "722",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari",
+    "margin": 1.0
+   },
+   {
+    "id": "GS-15",
+    "lat": -6.96806,
+    "lng": 110.46231,
+    "zone": "373",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Gebangsari"
    }
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
