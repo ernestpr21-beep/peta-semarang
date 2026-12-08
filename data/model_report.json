@@ -1680,7 +1680,10 @@
    "7-sampangan",
    "8-gebangsari",
    "8-jomblang",
-   "8-pandean-lamper"
+   "8-pandean-lamper",
+   "9-kramas",
+   "9-mangunharjo",
+   "9-sendangmulyo"
   ],
   "anchors": [
    {
@@ -3765,6 +3768,456 @@
     "year": 2026,
     "kind": "area",
     "kel": "Gebangsari"
+   },
+   {
+    "id": "KS-02",
+    "lat": -7.069952,
+    "lng": 110.438446,
+    "zone": "427",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Kramas",
+    "roads": [
+     "mulawarman selatan"
+    ]
+   },
+   {
+    "id": "KS-03",
+    "lat": -7.067985,
+    "lng": 110.437092,
+    "zone": "602",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Kramas",
+    "roads": [
+     "mulawarman"
+    ]
+   },
+   {
+    "id": "KS-05",
+    "lat": -7.07495,
+    "lng": 110.44619,
+    "zone": "392",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-07",
+    "lat": -7.07273,
+    "lng": 110.44424,
+    "zone": "773",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-08",
+    "lat": -7.07005,
+    "lng": 110.44834,
+    "zone": "1723",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-10",
+    "lat": -7.06956,
+    "lng": 110.44085,
+    "zone": "1726",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-15",
+    "lat": -7.072192,
+    "lng": 110.44713,
+    "zone": "773",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-09",
+    "lat": -7.0664,
+    "lng": 110.44303,
+    "zone": "474",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-12",
+    "lat": -7.06748,
+    "lng": 110.44113,
+    "zone": "1727",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas"
+   },
+   {
+    "id": "KS-14",
+    "lat": -7.06904,
+    "lng": 110.45057,
+    "zone": "1724",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Kramas",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SM-01",
+    "lat": -7.037833,
+    "lng": 110.481838,
+    "zone": "1013",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangmulyo",
+    "roads": [
+     "klipang"
+    ]
+   },
+   {
+    "id": "SM-02",
+    "lat": -7.036172,
+    "lng": 110.471781,
+    "zone": "412",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "klipang"
+    ]
+   },
+   {
+    "id": "SM-03",
+    "lat": -7.048002,
+    "lng": 110.479007,
+    "zone": "752",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangmulyo",
+    "roads": [
+     "klipang golf"
+    ]
+   },
+   {
+    "id": "SM-04",
+    "lat": -7.035392,
+    "lng": 110.467836,
+    "zone": "36",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "tulus harapan"
+    ]
+   },
+   {
+    "id": "SM-05",
+    "lat": -7.02917,
+    "lng": 110.468229,
+    "zone": "36",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "ketileng"
+    ]
+   },
+   {
+    "id": "SM-06",
+    "lat": -7.024679,
+    "lng": 110.466286,
+    "zone": "242",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "kedungmundu"
+    ]
+   },
+   {
+    "id": "SM-07",
+    "lat": -7.04317,
+    "lng": 110.48394,
+    "zone": "1013",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo"
+   },
+   {
+    "id": "SM-08",
+    "lat": -7.0453,
+    "lng": 110.47427,
+    "zone": "753",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SM-09",
+    "lat": -7.05039,
+    "lng": 110.48488,
+    "zone": "2379",
+    "lo": 500000,
+    "hi": 1000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo"
+   },
+   {
+    "id": "SM-10",
+    "lat": -7.042855,
+    "lng": 110.47855,
+    "zone": "1876",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo"
+   },
+   {
+    "id": "SM-11",
+    "lat": -7.031603,
+    "lng": 110.471973,
+    "zone": "741",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SM-12",
+    "lat": -7.04396,
+    "lng": 110.46875,
+    "zone": "413",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo",
+    "margin": 1.0
+   },
+   {
+    "id": "SM-13",
+    "lat": -7.053185,
+    "lng": 110.480265,
+    "zone": "761",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo"
+   },
+   {
+    "id": "SM-14",
+    "lat": -7.05029,
+    "lng": 110.47164,
+    "zone": "143",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SM-15",
+    "lat": -7.02972,
+    "lng": 110.47589,
+    "zone": "140",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangmulyo"
+   },
+   {
+    "id": "MH-01",
+    "lat": -7.051918,
+    "lng": 110.465622,
+    "zone": "627",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Mangunharjo",
+    "roads": [
+     "kompol r soekanto"
+    ]
+   },
+   {
+    "id": "MH-06",
+    "lat": -7.04317,
+    "lng": 110.45784,
+    "zone": "303",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo"
+   },
+   {
+    "id": "MH-07",
+    "lat": -7.0474,
+    "lng": 110.46276,
+    "zone": "394",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo"
+   },
+   {
+    "id": "MH-08",
+    "lat": -7.03872,
+    "lng": 110.45944,
+    "zone": "409",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo",
+    "margin": 1.0
+   },
+   {
+    "id": "MH-10",
+    "lat": -7.045037,
+    "lng": 110.465497,
+    "zone": "1865",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo"
+   },
+   {
+    "id": "MH-11",
+    "lat": -7.04945,
+    "lng": 110.47049,
+    "zone": "516",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo",
+    "margin": 1.0
+   },
+   {
+    "id": "MH-12",
+    "lat": -7.03895,
+    "lng": 110.45512,
+    "zone": "1716",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "MH-13",
+    "lat": -7.05297,
+    "lng": 110.46994,
+    "zone": "1866",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo",
+    "margin": 1.0
+   },
+   {
+    "id": "MH-15",
+    "lat": -7.04824,
+    "lng": 110.45781,
+    "zone": "394",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Mangunharjo"
    }
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
