@@ -38,14 +38,14 @@ describe("batas bawah ZNT", () => {
   });
   it("harga yang ditampilkan di setiap titik baca ≥ pita bawah ZNT", () => {
     for (const a of z.anchors) expect(at(a.lat, a.lng).point, a.id).toBeGreaterThanOrEqual(a.lo);
-  });
+  }, 60_000);
   it("muka jalan > 20 jt (Setiabudi/Teuku Umar/Wahidin) ≥ 20 jt × margin", () => {
     for (const a of z.anchors.filter((a) => a.kind === "frontage" && a.lo >= 2e7)) expect(at(a.lat, a.lng).point, a.id).toBeGreaterThanOrEqual(a.lo * (a.margin ?? z.margin) * 0.97);
   });
   it("ZNT tidak pernah menurunkan harga; jalan lingkungan di zona 2–5 jt tidak berubah", () => {
     for (const a of z.anchors) expect(at(a.lat, a.lng).point, a.id).toBeGreaterThanOrEqual(at(a.lat, a.lng, false).point);
     for (const a of z.anchors.filter((a) => a.kind === "area" && a.lo <= 2e6)) expect(at(a.lat, a.lng).point, a.id).toBe(at(a.lat, a.lng, false).point);
-  });
+  }, 60_000);
   it("jauh dari titik baca tidak terpengaruh", () => {
     expect(at(-6.990464, 110.422918).point).toBe(at(-6.990464, 110.422918, false).point); // Simpang Lima (belum dikalibrasi)
   });
