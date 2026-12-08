@@ -98,11 +98,25 @@ class Admin:
         return [k for k, _ in self.kec]
 
 
-_PHONE = re.compile(r'(?<!\d)(?:\+?62|0)\s?8[\d\s\-\.]{7,15}\d')
+_SEP = r'[\s.\-‐-―_/]*'
+# nomor HP 08xx / +62 8xx, juga bila antar-digit ada titik/spasi/strip (mis. "0.8.x.x....")
+_PHONE = re.compile(r'(?<![\d\w])(?:\+|00)?' + _SEP + r'(?:62|0)' + _SEP + r'8(?:' + _SEP + r'\d){7,11}(?![\d\w])')
 _EMAIL = re.compile(r'[\w.+-]+@[\w-]+\.[\w.]+')
 _WA = re.compile(r'(?:https?://)?(?:wa\.me|wa\.link|api\.whatsapp\.com|chat\.whatsapp\.com|whatsapp\.com/send)(?:/\S*)?', re.I)
 # nomor yang sebagian sudah disamarkan portal (mis. "08xx xxxx ----") tetap dihapus
 _PHONE_MASKED = re.compile(r'(?<!\d)(?:\+?62|0)\s?8[\d\s\.\-]{2,14}(?:-{2,}|x{2,}|\*{2,})', re.I)
+# nomor yang ditulis dengan kata (mis. "kosong delapan satu dua ...")
+_DIGIT_WORDS = {'nol': '0', 'kosong': '0', 'satu': '1', 'dua': '2', 'tiga': '3', 'empat': '4', 'lima': '5',
+                'enam': '6', 'tujuh': '7', 'delapan': '8', 'lapan': '8', 'sembilan': '9'}
+_WORDS = r'(?:nol|kosong|satu|dua|tiga|empat|lima|enam|tujuh|delapan|lapan|sembilan)'
+_PHONE_SPELLED = re.compile(r'\b' + _WORDS + r'\b(?:[\s,.\-/]+\b' + _WORDS + r'\b){7,}', re.I)
+
+
+def _scrub_spelled(m):
+    num = ''.join(_DIGIT_WORDS[w.lower()] for w in re.findall(_WORDS, m.group(0), re.I))
+    if num.startswith('08') and 10 <= len(num) <= 13:
+        return '[kontak dihapus]'
+    return m.group(0)
 
 
 def scrub_contacts(t):
@@ -111,6 +125,7 @@ def scrub_contacts(t):
         return t
     t = _WA.sub('[kontak dihapus]', t)
     t = _EMAIL.sub('[kontak dihapus]', t)
+    t = _PHONE_SPELLED.sub(_scrub_spelled, t)
     t = _PHONE_MASKED.sub('[kontak dihapus]', t)
     return _PHONE.sub('[kontak dihapus]', t)
 
