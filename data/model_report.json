@@ -1673,6 +1673,8 @@
   "rounds": [
    "1-jatingaleh",
    "10-tembalang",
+   "11-jangli",
+   "11-sambiroto",
    "2-jerakah",
    "3-gayamsari",
    "4-pedalangan",
@@ -4427,6 +4429,382 @@
     "year": 2026,
     "kind": "area",
     "kel": "Tembalang"
+   },
+   {
+    "id": "SO-01",
+    "lat": -7.025189,
+    "lng": 110.459731,
+    "zone": "242",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sambiroto",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "kompol r soekanto"
+    ]
+   },
+   {
+    "id": "SO-02",
+    "lat": -7.036752,
+    "lng": 110.458052,
+    "zone": "409",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sambiroto",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "kompol r soekanto"
+    ]
+   },
+   {
+    "id": "SO-03",
+    "lat": -7.024303,
+    "lng": 110.465514,
+    "zone": "2161",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SO-04",
+    "lat": -7.034038,
+    "lng": 110.459816,
+    "zone": "408",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sambiroto",
+    "roads": [
+     "elang"
+    ]
+   },
+   {
+    "id": "SO-05",
+    "lat": -7.03764,
+    "lng": 110.45084,
+    "zone": "1716",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SO-06",
+    "lat": -7.03298,
+    "lng": 110.452557,
+    "zone": "405",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-07",
+    "lat": -7.02783,
+    "lng": 110.46306,
+    "zone": "790",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-08",
+    "lat": -7.02817,
+    "lng": 110.45675,
+    "zone": "677",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-09",
+    "lat": -7.0405,
+    "lng": 110.45355,
+    "zone": "405",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-10",
+    "lat": -7.036523,
+    "lng": 110.45432,
+    "zone": "1716",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-11",
+    "lat": -7.03346,
+    "lng": 110.45638,
+    "zone": "678",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-12",
+    "lat": -7.03137,
+    "lng": 110.46549,
+    "zone": "788",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-13",
+    "lat": -7.024293,
+    "lng": 110.454777,
+    "zone": "1859",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-14",
+    "lat": -7.02856,
+    "lng": 110.45051,
+    "zone": "1859",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "SO-15",
+    "lat": -7.04397,
+    "lng": 110.4509,
+    "zone": "395",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sambiroto"
+   },
+   {
+    "id": "JG-01",
+    "lat": -7.02624,
+    "lng": 110.4372,
+    "zone": "165",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-02",
+    "lat": -7.03805,
+    "lng": 110.43832,
+    "zone": "166",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-03",
+    "lat": -7.02461,
+    "lng": 110.4414,
+    "zone": "165",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "JG-04",
+    "lat": -7.030405,
+    "lng": 110.435915,
+    "zone": "786",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "JG-05",
+    "lat": -7.03198,
+    "lng": 110.43786,
+    "zone": "1862",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli",
+    "margin": 1.0
+   },
+   {
+    "id": "JG-06",
+    "lat": -7.03548,
+    "lng": 110.43331,
+    "zone": "166",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-07",
+    "lat": -7.03531,
+    "lng": 110.44354,
+    "zone": "677",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-08",
+    "lat": -7.02329,
+    "lng": 110.435267,
+    "zone": "165",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "JG-09",
+    "lat": -7.0319,
+    "lng": 110.43273,
+    "zone": "784",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-10",
+    "lat": -7.0351,
+    "lng": 110.43693,
+    "zone": "515",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-11",
+    "lat": -7.035655,
+    "lng": 110.440445,
+    "zone": "1150",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli",
+    "margin": 1.0
+   },
+   {
+    "id": "JG-12",
+    "lat": -7.02733,
+    "lng": 110.43305,
+    "zone": "785",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-13",
+    "lat": -7.02982,
+    "lng": 110.44351,
+    "zone": "782",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-14",
+    "lat": -7.02771,
+    "lng": 110.44691,
+    "zone": "245",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
+   },
+   {
+    "id": "JG-15",
+    "lat": -7.03997,
+    "lng": 110.4439,
+    "zone": "512",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Jangli"
    }
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
