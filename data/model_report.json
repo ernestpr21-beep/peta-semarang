@@ -1672,6 +1672,7 @@
   "outsideScale": 0.5,
   "rounds": [
    "1-jatingaleh",
+   "10-tembalang",
    "2-jerakah",
    "3-gayamsari",
    "4-pedalangan",
@@ -4218,6 +4219,214 @@
     "year": 2026,
     "kind": "area",
     "kel": "Mangunharjo"
+   },
+   {
+    "id": "TB-01",
+    "lat": -7.056314,
+    "lng": 110.44046,
+    "zone": "25",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "roads": [
+     "profesor soedarto"
+    ]
+   },
+   {
+    "id": "TB-02",
+    "lat": -7.05506,
+    "lng": 110.434833,
+    "zone": "933",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "profesor soedarto"
+    ]
+   },
+   {
+    "id": "TB-03",
+    "lat": -7.0488,
+    "lng": 110.445869,
+    "zone": "25",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "roads": [
+     "profesor moeljono"
+    ]
+   },
+   {
+    "id": "TB-04",
+    "lat": -7.047023,
+    "lng": 110.435064,
+    "zone": "160",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "roads": [
+     "banyu putih"
+    ]
+   },
+   {
+    "id": "TB-05",
+    "lat": -7.052388,
+    "lng": 110.442932,
+    "zone": "25",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "roads": [
+     "lingkar utara undip"
+    ]
+   },
+   {
+    "id": "TB-06",
+    "lat": -7.060172,
+    "lng": 110.441514,
+    "zone": "933",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "margin": 1.0,
+    "r": [
+     60.0,
+     150.0
+    ],
+    "roads": [
+     "banjarsari"
+    ]
+   },
+   {
+    "id": "TB-07",
+    "lat": -7.057134,
+    "lng": 110.435644,
+    "zone": "933",
+    "lo": 20000000,
+    "hi": null,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tembalang",
+    "margin": 1.0,
+    "r": [
+     125.0,
+     250.0
+    ],
+    "roads": [
+     "k h sirojuddin"
+    ]
+   },
+   {
+    "id": "TB-08",
+    "lat": -7.04533,
+    "lng": 110.44342,
+    "zone": "159",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang"
+   },
+   {
+    "id": "TB-09",
+    "lat": -7.05089,
+    "lng": 110.434245,
+    "zone": "485",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang"
+   },
+   {
+    "id": "TB-10",
+    "lat": -7.04593,
+    "lng": 110.44668,
+    "zone": "159",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang"
+   },
+   {
+    "id": "TB-11",
+    "lat": -7.05872,
+    "lng": 110.43816,
+    "zone": "2169",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang",
+    "margin": 1.0
+   },
+   {
+    "id": "TB-12",
+    "lat": -7.05157,
+    "lng": 110.44531,
+    "zone": "25",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang",
+    "margin": 1.0
+   },
+   {
+    "id": "TB-13",
+    "lat": -7.06205,
+    "lng": 110.437165,
+    "zone": "167",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang"
+   },
+   {
+    "id": "TB-14",
+    "lat": -7.04073,
+    "lng": 110.44209,
+    "zone": "1151",
+    "lo": 5000000,
+    "hi": 10000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "TB-15",
+    "lat": -7.04433,
+    "lng": 110.43929,
+    "zone": "160",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tembalang"
    }
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
