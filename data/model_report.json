@@ -1760,6 +1760,8 @@
    "12-bulusan",
    "12-kedungmundu",
    "12-meteseh",
+   "13-sendangguwo",
+   "13-tandang",
    "2-jerakah",
    "3-gayamsari",
    "4-pedalangan",
@@ -5396,6 +5398,189 @@
     "year": 2026,
     "kind": "area",
     "kel": "Kedungmundu"
+   },
+   {
+    "id": "TD-01",
+    "lat": -7.015023,
+    "lng": 110.452981,
+    "zone": "242",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tandang",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ],
+    "roads": [
+     "kedungmundu"
+    ]
+   },
+   {
+    "id": "TD-02",
+    "lat": -7.018862,
+    "lng": 110.455664,
+    "zone": "242",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Tandang",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ],
+    "roads": [
+     "kedungmundu"
+    ]
+   },
+   {
+    "id": "TD-03",
+    "lat": -7.01751,
+    "lng": 110.4523,
+    "zone": "673",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-04",
+    "lat": -7.01883,
+    "lng": 110.44509,
+    "zone": "1857",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-05",
+    "lat": -7.02543,
+    "lng": 110.44788,
+    "zone": "1860",
+    "lo": 500000,
+    "hi": 1000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-06",
+    "lat": -7.02126,
+    "lng": 110.44311,
+    "zone": "780",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-07",
+    "lat": -7.02051,
+    "lng": 110.45319,
+    "zone": "396",
+    "lo": 500000,
+    "hi": 1000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-11",
+    "lat": -7.026,
+    "lng": 110.45018,
+    "zone": "1858",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-12",
+    "lat": -7.02173,
+    "lng": 110.44787,
+    "zone": "396",
+    "lo": 500000,
+    "hi": 1000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "TD-13",
+    "lat": -7.01376,
+    "lng": 110.44764,
+    "zone": "668",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Tandang"
+   },
+   {
+    "id": "SG-01",
+    "lat": -7.012986,
+    "lng": 110.449371,
+    "zone": "242",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "frontage",
+    "kel": "Sendangguwo",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ],
+    "roads": [
+     "kedungmundu"
+    ]
+   },
+   {
+    "id": "SG-02",
+    "lat": -7.00902,
+    "lng": 110.454975,
+    "zone": "658",
+    "lo": 10000000,
+    "hi": 20000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangguwo",
+    "margin": 1.0,
+    "r": [
+     25.0,
+     60.0
+    ]
+   },
+   {
+    "id": "SG-03",
+    "lat": -7.00917,
+    "lng": 110.44776,
+    "zone": "2074",
+    "lo": 2000000,
+    "hi": 5000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangguwo"
+   },
+   {
+    "id": "SG-08",
+    "lat": -7.01335,
+    "lng": 110.46126,
+    "zone": "2144",
+    "lo": 1000000,
+    "hi": 2000000,
+    "year": 2026,
+    "kind": "area",
+    "kel": "Sendangguwo"
    }
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
