@@ -35,7 +35,9 @@ function at(lat: number, lng: number, withZnt = true, withCaps = true, over?: Pa
 
 const caps = ds.model.caps!;
 // grup A analisis kemahalan ronde 15 yang DISETUJUI diturunkan; GP-07 & GP-11 (bukti tipis: 1 iklan 0,4 jt di bidang 16.139 m²) sengaja dilewati; grup B & C tidak disentuh
-const APPROVED = ["GP-02", "GP-08", "LG-01", "LG-03", "MS-09", "MS-12", "NK-01", "PK-08"];
+const APPROVED = ["GP-02", "GP-08", "LG-01", "LG-03", "MS-09", "MS-12", "NK-01", "PK-08", /* ronde 17 */ "PG-10", "CP-08", "CP-09", "CP-11", "JR-06"];
+// dua titik pita 0,2–0,5 jt dengan iklan jauh di atas pita: plafon = median iklan (modest), bukan pita atas × 1,15
+const MODEST = new Set(["LG-03", "CP-09"]);
 const SKIPPED = ["GP-07", "GP-11"];
 const near = (lat: number, lng: number) => Math.min(...caps.items.map((c) => haversine(lat, lng, c.lat, c.lng)));
 function haversine(la1: number, lo1: number, la2: number, lo2: number) {
@@ -43,17 +45,17 @@ function haversine(la1: number, lo1: number, la2: number, lo2: number) {
   const a = Math.sin(dl / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin(dn / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(a));
 }
-describe("plafon harga ronde 16 (disetujui pemilik)", () => {
+describe("plafon harga ronde 16–17 (disetujui pemilik)", () => {
   it("hanya id yang disetujui; GP-07/GP-11 dan grup B/C tidak ada; semua di Kec. Gunungpati", () => {
-    expect(caps.round).toBe("16");
+    expect(caps.round).toBe("16-17");
     expect(caps.items.map((c) => c.id).sort()).toEqual([...APPROVED].sort());
     for (const id of SKIPPED) expect(caps.items.find((c) => c.id === id)).toBeUndefined();
     for (const c of caps.items) {
       expect(c.kec, c.id).toBe("Gunungpati");
-      expect(c.round, c.id).toBe("16-gunungpati");
+      expect(c.round, c.id).toMatch(/^1[67]-/);
       // plafon tidak boleh di bawah pita bawah ZNT dan tidak melebihi pita atas × 1,15 (atau 1,2 jt untuk LG-03 sesuai arahan pemilik)
       expect(c.cap, c.id).toBeGreaterThanOrEqual(c.band[0]);
-      if (c.band[1]) expect(c.cap, c.id).toBeLessThanOrEqual(c.id === "LG-03" ? 1.2e6 : c.band[1] * 1.15);
+      if (c.band[1]) expect(c.cap, c.id).toBeLessThanOrEqual(MODEST.has(c.id) ? 1.2e6 : c.band[1] * 1.15);
       expect(ds.model.znt!.anchors.some((a) => a.id === c.id), c.id).toBe(true); // tiap plafon punya titik baca ZNT yang sama
     }
   });
@@ -82,7 +84,7 @@ describe("plafon harga ronde 16 (disetujui pemilik)", () => {
       if (d > 80.5) expect(b, `${la},${ln} jarak ${Math.round(d)} m`).toBe(a); // di luar radius tidak berubah
       if (b < a) lowered++;
     }
-    expect(lowered).toBeGreaterThan(8);
+    expect(lowered).toBeGreaterThan(13);
   }, 120_000);
   it("di luar kecamatan titik plafon tidak ada efek (kec lain / tanpa kec)", () => {
     for (const c of caps.items) {
