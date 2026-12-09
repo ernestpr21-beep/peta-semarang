@@ -44,7 +44,9 @@ describe("batas bawah ZNT", () => {
   });
   it("ZNT tidak pernah menurunkan harga; jalan lingkungan di zona 2–5 jt tidak berubah", () => {
     for (const a of z.anchors) expect(at(a.lat, a.lng).point, a.id).toBeGreaterThanOrEqual(at(a.lat, a.lng, false).point);
-    for (const a of z.anchors.filter((a) => a.kind === "area" && a.lo <= 2e6)) expect(at(a.lat, a.lng).point, a.id).toBe(at(a.lat, a.lng, false).point);
+    // Ronde 15 (Gunungpati): pita 2–5 jt di atas harga peta (peta 1,3–1,9 jt) sengaja menaikkan titik bacanya; semua anchor area lain di pita ≤2 jt tetap tidak berubah.
+    const SENGAJA_NAIK = new Set(["SR-06", "PK-05", "PK-13", "PK-14"]);
+    for (const a of z.anchors.filter((a) => a.kind === "area" && a.lo <= 2e6 && !SENGAJA_NAIK.has(a.id))) expect(at(a.lat, a.lng).point, a.id).toBe(at(a.lat, a.lng, false).point);
   }, 60_000);
   it("jauh dari titik baca tidak terpengaruh", () => {
     expect(at(-6.990464, 110.422918).point).toBe(at(-6.990464, 110.422918, false).point); // Simpang Lima (belum dikalibrasi)
