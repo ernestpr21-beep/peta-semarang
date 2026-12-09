@@ -7857,6 +7857,137 @@
   ],
   "note": "Batas bawah dari ZNT BPN (Bhumi, nilai pita per zona). Harga pasar = max(model, pita bawah × margin) di sekitar titik baca; ZNT hanya penahan bawah, bukan harga pasar."
  },
+ "caps": {
+  "round": "16",
+  "r": [
+   30.0,
+   80.0
+  ],
+  "outsideScale": 0.5,
+  "items": [
+   {
+    "id": "LG-01",
+    "lat": -7.086887,
+    "lng": 110.372335,
+    "cap": 1700000,
+    "kel": "Plalangan",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     1000000,
+     2000000
+    ],
+    "medianPn": 1736480,
+    "n": 4
+   },
+   {
+    "id": "GP-02",
+    "lat": -7.091092,
+    "lng": 110.353676,
+    "cap": 1600000,
+    "kel": "Gunung Pati",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     1000000,
+     2000000
+    ],
+    "medianPn": 1576646,
+    "n": 6
+   },
+   {
+    "id": "GP-08",
+    "lat": -7.07515,
+    "lng": 110.36399,
+    "cap": 790000,
+    "kel": "Gunung Pati",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     500000,
+     1000000
+    ],
+    "medianPn": 790541,
+    "n": 3
+   },
+   {
+    "id": "MS-12",
+    "lat": -7.0972,
+    "lng": 110.38728,
+    "cap": 960000,
+    "kel": "Mangunsari",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     500000,
+     1000000
+    ],
+    "medianPn": 955623,
+    "n": 2
+   },
+   {
+    "id": "NK-01",
+    "lat": -7.078317,
+    "lng": 110.37212,
+    "cap": 1100000,
+    "kel": "Nongkosawit",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     500000,
+     1000000
+    ],
+    "medianPn": 1385986,
+    "n": 2
+   },
+   {
+    "id": "MS-09",
+    "lat": -7.08721,
+    "lng": 110.3784,
+    "cap": 1100000,
+    "kel": "Mangunsari",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     500000,
+     1000000
+    ],
+    "medianPn": 1409052,
+    "n": 1
+   },
+   {
+    "id": "PK-08",
+    "lat": -7.09525,
+    "lng": 110.39891,
+    "cap": 1100000,
+    "kel": "Pakintelan",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     500000,
+     1000000
+    ],
+    "medianPn": 1561054,
+    "n": 1
+   },
+   {
+    "id": "LG-03",
+    "lat": -7.09363,
+    "lng": 110.36758,
+    "cap": 1200000,
+    "kel": "Plalangan",
+    "kec": "Gunungpati",
+    "round": "16-gunungpati",
+    "band": [
+     200000,
+     500000
+    ],
+    "medianPn": 1111398,
+    "n": 1
+   }
+  ],
+  "note": "Plafon harga disetujui pemilik (ronde 16): untuk titik yang peta-nya jauh di atas pita ZNT DAN median iklan ≤300 m (grup A), harga diturunkan ke median iklan, dijepit ke ≤ pita atas ZNT × ~1,1. Hanya menurunkan, lokal (penuh 30 m, hilang di 80 m), hanya di kecamatan yang sama; terpisah dari batas bawah ZNT (batas bawah tetap menang)."
+ },
  "featurePricing": {
   "mKec": 10,
   "mKel": 40,
