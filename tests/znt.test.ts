@@ -21,11 +21,11 @@ const roadsAround = (lat: number, lng: number) => {
   }
   return out;
 };
-function at(lat: number, lng: number, withZnt = true) {
+function at(lat: number, lng: number, withZnt = true, withCaps = true) {
   const k = findFeature(lat, lng, kel)?.properties;
   const acc = detectAccess(lat, lng, roadsAround(lat, lng));
   const f = featureAt(fg, lat, lng);
-  const model = withZnt ? ds.model : { ...ds.model, znt: undefined };
+  const model = { ...ds.model, ...(withZnt ? {} : { znt: undefined }), ...(withCaps ? {} : { caps: undefined }) };
   const r = estimatePrice({ lat, lng, insideCity: true, comps: ds.comparables, model, kelStat: findAreaStat(ds.kelurahan, k?.name ?? null, k?.kecamatan),
     kecStat: findAreaStat(ds.kecamatan, k?.kecamatan ?? null), kel: k?.name ?? null, kec: k?.kecamatan ?? null, area: 150, campus: nearestCampus(lat, lng, ds.campuses),
     feature: f, shop: f?.sh ?? null, frontRoad: acc.nearest.utama ?? null, zoneStat: ds.zones?.find((z) => z.name === k?.name && z.kec === k?.kecamatan) ?? null }) as PriceEstimateResult;
@@ -43,10 +43,12 @@ describe("batas bawah ZNT", () => {
     for (const a of z.anchors.filter((a) => a.kind === "frontage" && a.lo >= 2e7)) expect(at(a.lat, a.lng).point, a.id).toBeGreaterThanOrEqual(a.lo * (a.margin ?? z.margin) * 0.97);
   });
   it("ZNT tidak pernah menurunkan harga; jalan lingkungan di zona 2–5 jt tidak berubah", () => {
+    // batas bawah tidak pernah menurunkan harga: dengan plafon ronde 16 aktif di kedua sisi (hanya efek ZNT yang diukur) DAN dengan plafon dimatikan di kedua sisi
     for (const a of z.anchors) expect(at(a.lat, a.lng).point, a.id).toBeGreaterThanOrEqual(at(a.lat, a.lng, false).point);
+    for (const a of z.anchors) expect(at(a.lat, a.lng, true, false).point, a.id).toBeGreaterThanOrEqual(at(a.lat, a.lng, false, false).point);
     // Ronde 15 (Gunungpati): pita 2–5 jt di atas harga peta (peta 1,3–1,9 jt) sengaja menaikkan titik bacanya; semua anchor area lain di pita ≤2 jt tetap tidak berubah.
     const SENGAJA_NAIK = new Set(["SR-06", "PK-05", "PK-13", "PK-14"]);
-    for (const a of z.anchors.filter((a) => a.kind === "area" && a.lo <= 2e6 && !SENGAJA_NAIK.has(a.id))) expect(at(a.lat, a.lng).point, a.id).toBe(at(a.lat, a.lng, false).point);
+    for (const a of z.anchors.filter((a) => a.kind === "area" && a.lo <= 2e6 && !SENGAJA_NAIK.has(a.id))) expect(at(a.lat, a.lng, true, false).point, a.id).toBe(at(a.lat, a.lng, false, false).point);
   }, 60_000);
   it("jauh dari titik baca tidak terpengaruh", () => {
     expect(at(-6.990464, 110.422918).point).toBe(at(-6.990464, 110.422918, false).point); // Simpang Lima (belum dikalibrasi)

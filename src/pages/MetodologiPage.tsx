@@ -1012,6 +1012,7 @@ function FrontageSection() {
 function ZntSection() {
   const ds = useDataset();
   const z = ds.data?.model.znt;
+  const caps = ds.data?.model.caps;
   if (!z) return null;
   const kels = [...new Set(z.anchors.map((a) => a.kel))].join(", ");
   const nf = z.anchors.filter((a) => a.kind === "frontage").length;
@@ -1035,6 +1036,13 @@ function ZntSection() {
         pita yang lebih rendah.
       </p>
       <p className="text-xs text-fg-muted">{z.note}</p>
+      {caps ? (
+        <p>
+          <b>Plafon harga (ronde {caps.round}, disetujui pemilik).</b> Terpisah dari batas bawah ZNT: di {caps.items.length} titik Kec. Gunungpati ({caps.items.map((c) => c.id).join(", ")}) harga peta jauh di atas pita ZNT <i>dan</i>{" "}
+          di atas median iklan ≤300 m, sehingga harga diturunkan ke median iklan (dijepit ≤ pita atas ZNT × ~1,1; bidang 150 m², dibandingkan pada harga yang sama). Plafon hanya menurunkan, penuh sampai {caps.r[0]} m dari titik dan hilang di {caps.r[1]} m
+          (di luar kelurahan titik radius dikali {caps.outsideScale ?? 1}; tidak berlaku di kecamatan lain). Batas bawah ZNT tetap menang atas plafon. Titik dengan bukti tipis (GP-07, GP-11) dan titik yang hanya didukung ZNT tidak diubah. Daftar, bukti, dan alasan ada di <code>data/price_caps.csv</code>.
+        </p>
+      ) : null}
     </>
   );
 }

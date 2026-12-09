@@ -57,6 +57,8 @@ export interface PriceEstimateResult {
   corridor: CorridorPremium | null;
   /** batas bawah ZNT BPN yang berlaku di titik ini (null bila tidak ada jangkar dekat) */
   znt: { front: ZntFloor | null; area: ZntFloor | null } | null;
+  /** plafon harga yang berlaku di titik ini (ronde 16; null bila tidak ada plafon dekat), terpisah dari batas bawah ZNT */
+  caps: PriceCapHit[] | null;
   campus: { name: string; distanceM: number } | null;
   dateMin: string;
   dateMax: string;
@@ -275,6 +277,14 @@ export interface ZntFloor {
   /** pengali yang diterapkan (≥ 1) */
   mult: number;
 }
+export interface PriceCapHit {
+  id: string;
+  /** plafon harga (jt-an Rp/m², bidang 150 m²) */
+  cap: number;
+  distanceM: number;
+  /** bobot 0–1 (1 = penuh) */
+  w: number;
+}
 const taper = (d: number, r: [number, number]) => (d <= r[0] ? 1 : d >= r[1] ? 0 : 1 - (d - r[0]) / (r[1] - r[0]));
 type ZntHit = { kind: ZntFloor["kind"]; id: string; zone: string | null; lo: number; hi: number | null; year: number; margin: number; d: number; w: number };
 function ringDist(lat: number, lng: number, ring: number[][]) {
@@ -319,6 +329,20 @@ export function zntAnchors(model: PriceModel, lat: number, lng: number, road: { 
     if (w > 0) out.push({ kind: "zone", id: zz.ids.join(","), zone: zz.zone, lo: zz.lo, hi: zz.hi, year: zz.year, margin: zz.margin ?? z.margin, d, w });
   }
   return { front: front && front.w > 0 ? front : null, area: out };
+}
+
+/** Plafon harga (disetujui pemilik): titik plafon terdekat yang berlaku di (lat,lng). Hanya untuk kecamatan yang sama; di luar kelurahan titik plafon radius dikali outsideScale. */
+export function priceCapsAt(model: PriceModel, lat: number, lng: number, kel?: string | null, kec?: string | null): PriceCapHit[] {
+  const c = model.caps;
+  if (!c) return [];
+  const out: PriceCapHit[] = [];
+  for (const it of c.items) {
+    if (kec == null || normalizeName(kec) !== normalizeName(it.kec)) continue;
+    const d = haversineMeters(lat, lng, it.lat, it.lng) / (kel != null && normalizeName(kel) !== normalizeName(it.kel) ? (c.outsideScale ?? 1) : 1);
+    const w = taper(d, it.r ?? c.r);
+    if (w > 0) out.push({ id: it.id, cap: it.cap, distanceM: Math.round(d), w });
+  }
+  return out;
 }
 
 /** Pengali kedekatan kampus untuk jarak tertentu (1 bila > pita terjauh / tidak diketahui) */
@@ -584,6 +608,18 @@ export function estimatePrice(opts: {
     autoTiers[t] = { tier: t, point: roundSig(point, 2), low: roundSig(point * Math.exp(-Z50 * sig), 2), high: roundSig(point * Math.exp(Z50 * sig), 2) };
   }
 
+  // plafon harga ronde 16 (disetujui pemilik, terpisah dari batas bawah ZNT): hanya menurunkan, lokal; diterapkan sebelum batas bawah ZNT sehingga batas bawah tetap menang
+  const capHits = model.caps ? priceCapsAt(model, lat, lng, opts.kel, opts.kec) : [];
+  if (capHits.length) {
+    const sf150 = sizeFactor(model, 150, sizeLevelZ(model, level));
+    const mult = (point: number) => capHits.reduce((m, h) => Math.min(m, 1 - h.w * (1 - Math.min(1, (h.cap * sf) / sf150 / point))), 1);
+    const apply = (tp: TierPrice): TierPrice => {
+      const m = mult(tp.point);
+      return m >= 1 ? tp : { ...tp, point: roundSig(tp.point * m, 2), low: roundSig(tp.low * m, 2), high: roundSig(tp.high * m, 2) };
+    };
+    for (const t of TIER_ORDER) { tiers[t] = apply(tiers[t]); autoTiers[t] = apply(autoTiers[t]); }
+  }
+
   // batas bawah ZNT BPN (harga pasar ≥ pita bawah ZNT × margin di sekitar titik baca)
   let znt: { front: ZntFloor | null; area: ZntFloor | null } | null = null;
   if (model.znt) {
@@ -678,6 +714,7 @@ export function estimatePrice(opts: {
     campusFactor: campusF,
     corridor,
     znt,
+    caps: capHits.length ? capHits : null,
     campus: opts.campus ?? null,
     dateMin: dates[0] ?? "",
     dateMax: dates[dates.length - 1] ?? "",

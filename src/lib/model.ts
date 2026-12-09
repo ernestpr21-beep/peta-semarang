@@ -140,6 +140,16 @@ export interface PriceModel {
     zoneR?: number;
     note: string;
   };
+  /** batas ATAS harga (plafon) per titik, disetujui pemilik, terpisah dari batas bawah ZNT (ronde 16); hanya bisa menurunkan, lokal sempit */
+  caps?: {
+    round: string;
+    /** radius default [penuh, nol] m */
+    r: [number, number];
+    /** radius dikali ini untuk titik di luar kelurahan titik plafon */
+    outsideScale?: number;
+    items: { id: string; lat: number; lng: number; cap: number; kel: string; kec: string; r?: [number, number]; round: string; band: [number, number | null]; medianPn: number | null; n: number }[];
+    note: string;
+  };
   /** 2026-10-9: premi muka jalan (tier utama) = kelas jalan + intensitas toko sepanjang jalan + efek ruas bernama (disusutkan) */
   frontage?: {
     maxRoadM: number;
